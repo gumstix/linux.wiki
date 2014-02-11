@@ -1,0 +1,11 @@
+## Building Kernel Gumstix COM 
+
+Copy Kernel configuration file for your COM from [Gumstix Yocto Project Meta-Gumstix repository](https://github.com/gumstix/meta-gumstix/tree/dylan/recipes-kernel/linux) into your Kernel directory and name it `.config`. 
+
+For example, Kernel 3.5 configuration for Overo is [here](https://github.com/gumstix/meta-gumstix/tree/dylan/recipes-kernel/linux/linux-gumstix-3.5/overo). 
+
+Then build with the following:
+
+```
+make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- uImage
+```
