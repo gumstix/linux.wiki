@@ -11,3 +11,6 @@ Then build with the following:
 ```
 make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- uImage
 ```
+
+## For More Information on the Gumstix Yocto Project
+Please visit [the Gumstix Yocto Project Wiki](https://github.com/gumstix/Gumstix-YoctoProject-Repo/wiki)
