@@ -9,7 +9,7 @@ For example, Kernel 3.5 configuration for Overo is [here](https://github.com/gum
 Then build with the following:
 
 ```
-make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- uImage
+make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- LOADADDR=0x82000000 uImage
 ```
 
 ## For More Information on the Gumstix Yocto Project
