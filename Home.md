@@ -11,7 +11,7 @@ git init
 git remote add linus https://github.com/user/repo.git git://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux-2.6.git
 git checkout v3.17
 ```
-Copy Kernel configuration file for your COM from the Gumstix Yocto Project Meta-Gumstix repository(https://github.com/gumstix/meta-gumstix/recipes-kernel/linux/linux-gumstix-3.17/<overo/duovero/pepper>) into your kernel directory and name it `.config`. 
+Copy Kernel configuration file for your COM from the Gumstix Yocto Project Meta-Gumstix repository(meta-gumstix/recipes-kernel/linux/linux-gumstix-3.17/<overo/duovero/pepper>) into your kernel directory and name it `.config`. 
 
 If you are using the latest root file system built from Gumstix Yocto Project 1.6 or later, make sure you enable these two configurations in the kernel configuration file as the systemd needs them:
 
