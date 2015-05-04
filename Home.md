@@ -53,6 +53,5 @@ make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- modules -j 4
 ```
 To install current kernel modules to SD card root file system, use:
 ```
-sudo INSTALL_MOD_PATH=/media/username/rootfs make ARCH=arm
-CROSS_COMPILE=arm-linux-gnueabi- modules_install
+sudo INSTALL_MOD_PATH=/media/username/rootfs make ARCH=arm CROSS_COMPILE=arm-linux-gnueabi- modules_install
 ```
