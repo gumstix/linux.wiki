@@ -7,10 +7,9 @@ The 3.17 kernel supports DT(device tree). We can compile the *.dtb and put it in
 
 To get the kernel:
 ```
-git init
-git remote add linus https://github.com/user/repo.git git://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux-2.6.git
-git checkout v3.17
+git clone git@github.com:gumstix/linux.git
 ```
+
 Copy Kernel configuration file for your COM from [Gumstix Yocto Project Meta-Gumstix repository](https://github.com/gumstix/meta-gumstix/tree/dizzy/recipes-kernel/linux) into your Kernel directory and name it `.config`. 
 
 For example, Kernel 3.17 configuration for Overo is [here](https://github.com/gumstix/meta-gumstix/blob/dizzy/recipes-kernel/linux/linux-gumstix-3.17/overo). 
